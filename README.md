@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Élève-ingénieur Big Data & IA · Futur AI Engineer · ML de bout en bout & systèmes LLM</b><br>
-  📍 Salé, Maroc · 🔍 <b>Je cherche un stage PFE en AI Engineering</b> (dès février 2027)
+  📍 Salé, Maroc · 🔍 <b>Je cherche un stage PFE en Data / AI Engineering</b> (dès février 2027)
 </p>
 
 <p align="center">
